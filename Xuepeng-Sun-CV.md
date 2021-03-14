@@ -48,7 +48,7 @@
 <li>C Xu#, <b><u>X Sun#*</b></u>, A Taylor, C Jiao, Y Xu, X Cai, X Wang, C Ge, G Pan, Q Wang, Z Fei, Q Wang* (2017). Diversity, Distribution, and evolution of tomato viruses in China uncovered by small RNA sequencing. <b><i>Journal of Virology</i></b> 91: e00173-00117. (IF= 4.501)</li>
 <li>Z Wang#, <b><u>X Sun#</b></u>, X Guo, H Jiang, Z Gu (2015). Evolution of gene regulation during transcription and translation. <b><i>Genome Biology and Evolution</i></b> 7:1155–1167. (IF= 3.462)</li>
 <li>R Lei, K Ye, Z Gu, <b><u>X Sun*</b></u> (2015). Diminishing returns in next-generation sequencing (NGS) transcriptome data. <b><i>Gene</i></b> 557: 82-87. (IF=2.638)</li>
-<li>X Sun</b></u>, Z Wang, H Jiang, H Li, Z Gu (2016). Coordinated transcriptional and post-transcriptional regulation of mitochondrial functions in yeast strains. <b><i>PLoS One</i></b> 11: e0153523. (IF= 2.74)</li>
+<li><b><u>X Sun</b></u>, Z Wang, H Jiang, H Li, Z Gu (2016). Coordinated transcriptional and post-transcriptional regulation of mitochondrial functions in yeast strains. <b><i>PLoS One</i></b> 11: e0153523. (IF= 2.74)</li>
 <li><b><u>X Sun</b></u> R Ruan, L Lin, C Zhu, M Wang, H Li, D Yu (2013). Genomewide investigation into DNA elements and ABC transporters involved in imazalil resistance in <i>Penicillium digitatum</i>. <b><i>FEMS Microbiology Letters</i></b> 348:11-18. (IF= 1.987)</li>
 <li><b><u>X Sun</b></u>, Q Xu, R Ruan, T Zhang, C Zhu, H Li (2013). PdMLE1, a specific and active transposon acts as a promoter and confers <i>Penicillium digitatum</i> with DMI resistance. <b><i>Environmental Microbiology Reports</i></b> 5:135-142. (IF= 2.975)</li>
 <li><b><u>X Sun</b></u>, J Wang, D Feng, Z Ma, H Li (2011). PdCYP51B, a new putative sterol 14α-demethylase gene of <i>Penicillium digitatum</i> involved in resistance to imazalil and other fungicides inhibiting ergosterol synthesis. <b><i>Applied Microbiology and Biotechnology</i></b> 91:1107-1119. (IF= 3.53)</li>
@@ -79,7 +79,7 @@
 <li>T Zhang, Q Xu, <b><u>X Sun</u></b>, H Li (2013). The calcineurin-responsive transcription factor Crz1 is required for conidation, full virulence and DMI resistance in <i>Penicillium digitatum</i>. <b><i>Microbiological Research</i></b> 168:211-222.
 <li>J Wang, <b><u>X Sun</u></b>, L Lin, T Zhang, Z Ma, H Li (2012). PdMfs1, a major facilitator superfamily transporter from <i>Penicillium digitatum</i>, is partially involved in the imazalil-resistance and pathogenicity. <b><i>African Journal of Microbiology Research</i></b> 6:95-105.
 <li>Y Fu, M Wang, R Ruan, C Zhu, <b><u>X Sun</u></b>, H Li (2015). Baseline sensitivity to fludioxonil of <i>Penicillum digitatum</i> population from citrus in China. <b><i>Acta Agriculturae Zhejiangensis</i></b> 27:68-74 (In Chinese).
-<li>M Zhang, C Zhang, <b><u>X Sun</u><b>, H Li, Z Zhu (2015). CRISPR/Cas: the emerging tool for insect genomic study. <b><i>Chinese Bulletin of Life Sciences</i></b> 27:99-106 (In Chinese).
+<li>M Zhang, C Zhang, <b><u>X Sun</u></b>, H Li, Z Zhu (2015). CRISPR/Cas: the emerging tool for insect genomic study. <b><i>Chinese Bulletin of Life Sciences</i></b> 27:99-106 (In Chinese).
 <li>D Feng, <b><u>X Sun</u><b>, L Jiang, J Chen, H Li (2011). Resistance level and mechanism of <i>Penicillium digitatum</i> to imazalil and carbendazim in Quzhou, Zhejiang. <b><i>Chinese Journal of Pesticide Science</i><b> 13:341-346 (In Chinese).
 </ol>
 </p>
