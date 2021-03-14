@@ -25,13 +25,6 @@
 <p>American Society for Microbiology (ASM)</p>
 <br><br/>
 
-<p><b>Honors & Awards</b></p>
-<p>Scholarship for visiting PhD program, China Scholarship Council, 2012 – 2015</p>
-<p>National graduate scholarship, Ministry of Education of China, 2013</p>
-<p>Honors Excellent Student, Zhejiang University, 2010 & 2011</p>
-<p>Nandu Scholarship, Zhejiang University, 2011</p>
-<br><br/>
-
 <p><b>Research Interest</b></p>
 <p><b>1.	Evolutionary and functional genomics in plants and fungi</b> – the development of sequencing technology has given rise to a wealth of genomic information for living organisms. Using these data and the sequencing technologies, I try to understand critical questions in the evolution and biology of plants and fungi, such as a) the nature of adaptive traits that allowed the first plants to survive the challenges of life on land; and b) genome signature and adaptation that enabled multi-kingdom endosymbiosis between AM fungi and plants/bacteria.</p>
 <p><b>2.	Application of NGS technologies and bioinformatics in crop improvement</b> – I am interested in using NGS technologies in combination with bioinformatics and population genetics approach to identify key genes that control important agronomic traits to facilitate crop improvement. We have developed tools and pipelines for such task and applied to a number of crops including apple and spinach.  </p>
