@@ -80,7 +80,7 @@
 <li>J Wang, <b><u>X Sun</u></b>, L Lin, T Zhang, Z Ma, H Li (2012). PdMfs1, a major facilitator superfamily transporter from <i>Penicillium digitatum</i>, is partially involved in the imazalil-resistance and pathogenicity. <b><i>African Journal of Microbiology Research</i></b> 6:95-105.
 <li>Y Fu, M Wang, R Ruan, C Zhu, <b><u>X Sun</u></b>, H Li (2015). Baseline sensitivity to fludioxonil of <i>Penicillum digitatum</i> population from citrus in China. <b><i>Acta Agriculturae Zhejiangensis</i></b> 27:68-74 (In Chinese).
 <li>M Zhang, C Zhang, <b><u>X Sun</u></b>, H Li, Z Zhu (2015). CRISPR/Cas: the emerging tool for insect genomic study. <b><i>Chinese Bulletin of Life Sciences</i></b> 27:99-106 (In Chinese).
-<li>D Feng, <b><u>X Sun</u></b>, L Jiang, J Chen, H Li (2011). Resistance level and mechanism of <i>Penicillium digitatum</i> to imazalil and carbendazim in Quzhou, Zhejiang. <b><i>Chinese Journal of Pesticide Science</i><b> 13:341-346 (In Chinese).
+<li>D Feng, <b><u>X Sun</u></b>, L Jiang, J Chen, H Li (2011). Resistance level and mechanism of <i>Penicillium digitatum</i> to imazalil and carbendazim in Quzhou, Zhejiang. <b><i>Chinese Journal of Pesticide Science</i></b> 13:341-346 (In Chinese).
 </ol>
 </p>
 <br>
