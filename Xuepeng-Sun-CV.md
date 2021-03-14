@@ -63,51 +63,61 @@
 </p>
 
 <p><b><i>Co-author papers</i></b></p>
-<li>G Philippe, I Sorensen, C Jiao, X Sun, Z Fei, DS Domozych, JK Rose. (2020). Cutin and suberin: assembly and origins of specialized lipidic cell wall scaffolds. Current Opinion in Plant Biology 55:11-20.</li>
-<li>H Ma, B Zhang, Y Gai, X Sun, KR Chung, H Li (2019). Cell-wall-degrading enzymes required for virulence in the host selective toxin-producing necrotroph Alternaria alternata of citrus. Frontiers in Microbiology 10:2514.</li> 
-21.	B Peng, B Qin, J Cai, X Sun, H Wu, Q Gu (2019). First report of Luffa aphid-borne yellows virus in Cucurbita mostchata in China. Plant Disease 103, 2481.
-22.	SJ Watts-Williams, B Emmett, V Levesque-Tremblay, AM. MacLean, JW. Satterlee, X Sun, Z Fei, MJ Harrison (2019). Diverse Sorghum bicolor accessions show marked variation in growth and transcriptional responses to arbuscular mycorrhizal fungi. Plant Cell and Environment 42:1758-1774.
-23.	LM Müller, K Flokova, E Schnabel, X Sun, Z Fei, J Frugoli, MJ Harrison (2019). CLE-SUNN regulatory module represses development of arbuscular mycorrhiza by regulating strigolactone biosynthesis. Nature Plants 5:933-939.
-24.	KSD Kothapalli, HG Park, X Guo, X Sun, J Zhou, SS Hyon, X Qin, P Lawrence, RR Ran-Ressler, JY Zhang, Z Gu, JT Brenna (2018). A novel FADS2 isoform identified in human milk fat globule suppresses FADS2 mediated Δ6-desaturation of omega-3 fatty acids. Prostaglandins Leukot Essent Fatty Acids S0952-3278(18)30068-1
-25.	Y Chen, J Wang, N Yang, Z Wen, X Sun, Y Chai, Z Ma (2018). Wheat microbiome bacteria can reduce virulence of a plant pathogenic fungus by altering histone acetylation. Nature Communications 9:3429.
-26.	C Xu, C Jiao, H Sun, X Cai, X Wang, C Ge, Y Zheng, W Liu, X Sun, Y Xu, J Deng, Z Zhang, S Huang, S Dai, B Mou, Q Wang, Z Fei, Q Wang (2017). Draft genome of spinach and transcriptome diversity of 120 Spinacia accessions. Nature Communications 8:15275.
-27.	R Ruan, M Wang, X Liu, X Sun, K Chung, H Li (2017). Functional analysis of two sterol regulatory element binding proteins in Penicillium digitatum. PLoS One 12:e0176485. 
-28.	M Wang, X Sun, D Yu, J Xu K Chung, H Li. (2016). Genomic and transcriptomic analyses of the tangerine pathotype of Alternaria alternata in response to oxidative stress. Scientific Reports 6:32437.
-29.	H Ma, X Sun, M Wang, Y Gai, K Chung, H Li. (2016). The citrus postharvest pathogen Penicillium digitatum depends on the PdMpkB kinase for developmental and virulence functions. International Journal of Food Microbiology 235:167-176.
-30.	C Zhu, W Wang, M Wang, R Ruan, X Sun, M He, C Mao, H Li. (2015). Deletion of PdMit1, a homolog of yeast Csg1, affects growth and Ca 2+ sensitivity of the fungus Penicillium digitatum, but does not alter virulence. Research in Microbiology 166:143-152.
-31.	M Wang, X Sun, C Zhu, Q Xu, R Ruan, D Yu, H Li (2015). PdbrlA, PdabaA and PdwetA control distinct stages of conidiogenesis in¬ Penicillium digitatum. Research in Microbiology 166:56-65.
-32.	M Wang, C Chen, C Zhu, X Sun, R Ruan, H Li (2014). Os2 MAP kinase-mediated osmostress tolerance in Penicillium digitatum is associated with its positive regulation on glycerol synthesis and negative regulation on ergosterol synthesis. Microbiological Research 169:511-521.
-33.	Q Xu, C Zhu, M Wang, X Sun, H Li (2014). Improvement of a gene targeting system for genetic manipulation in Penicillium digitatum. Journal of Zhejiang University Science B 15:116-124.
-34.	T Zhang, X Sun, Q Xu, C Zhu, Q Li, H Li (2013). PdSNF1, a sucrose non-fermenting protein kinase gene, is required for Penicillium digitatum conidiation and virulence. Applied Microbiology and Biotechnology 97:5433-5445.
-35.	T Zhang, X Sun, Q Xu, C Luis González, H Li (2013). The pH signaling transcription factor PacC is required for full virulence in Penicillium digitatum. Applied Microbiology and Biotechnology 97:9087-9098.
-36.	T Zhang, Q Xu, X Sun, H Li (2013). The calcineurin-responsive transcription factor Crz1 is required for conidation, full virulence and DMI resistance in Penicillium digitatum. Microbiological Research 168:211-222.
-37.	J Wang, X Sun, L Lin, T Zhang, Z Ma, H Li (2012). PdMfs1, a major facilitator superfamily transporter from Penicillium digitatum, is partially involved in the imazalil-resistance and pathogenicity. African Journal of Microbiology Research 6:95-105.
-38.	Y Fu, M Wang, R Ruan, C Zhu, X Sun, H Li (2015). Baseline sensitivity to fludioxonil of       Penicillum digitatum population from citrus in China. Acta Agriculturae Zhejiangensis 27:68-74 (In Chinese).
-39.	M Zhang, C Zhang, X Sun, H Li, Z Zhu (2015). CRISPR/Cas: the emerging tool for insect genomic study. Chinese Bulletin of Life Sciences 27:99-106 (In Chinese).
-40.	D Feng, X Sun, L Jiang, J Chen, H Li (2011). Resistance level and mechanism of Penicillium digitatum to imazalil and carbendazim in Quzhou, Zhejiang. Chinese Journal of Pesticide Science 13:341-346 (In Chinese).
+<p>
+<pstyle="line-height:50px;">
+<ol>
+<li>G Philippe, I Sorensen, C Jiao, <b><u>X Sun</u></b>, Z Fei, DS Domozych, JK Rose. (2020). Cutin and suberin: assembly and origins of specialized lipidic cell wall scaffolds. <b><i>Current Opinion in Plant Biology</i></b> 55:11-20.
+<li>H Ma, B Zhang, Y Gai, <b><u>X Sun</u></b>, KR Chung, H Li (2019). Cell-wall-degrading enzymes required for virulence in the host selective toxin-producing necrotroph <i>Alternaria alternata</i> of citrus. <b><i>Frontiers in Microbiology</i></b> 10:2514.
+<li>B Peng, B Qin, J Cai, <b><u>X Sun</u></b>, H Wu, Q Gu (2019). First report of Luffa aphid-borne yellows virus in <i>Cucurbita mostchata</i> in China. <b><i>Plant Disease</i></b> 103, 2481.
+<li>SJ Watts-Williams, B Emmett, V Levesque-Tremblay, AM. MacLean, JW. Satterlee, <b><u>X Sun</u></b>, Z Fei, MJ Harrison (2019). Diverse <i>Sorghum bicolor</i> accessions show marked variation in growth and transcriptional responses to arbuscular mycorrhizal fungi. <b><i>Plant Cell and Environment</i></b> 42:1758-1774.
+<li>LM Müller, K Flokova, E Schnabel, <b><u>X Sun</u></b>, Z Fei, J Frugoli, MJ Harrison (2019). CLE-SUNN regulatory module represses development of arbuscular mycorrhiza by regulating strigolactone biosynthesis. <b><i>Nature Plants</i></b> 5:933-939.
+<li>KSD Kothapalli, HG Park, X Guo, <b><u>X Sun</u></b>, J Zhou, SS Hyon, X Qin, P Lawrence, RR Ran-Ressler, JY Zhang, Z Gu, JT Brenna (2018). A novel FADS2 isoform identified in human milk fat globule suppresses FADS2 mediated Δ6-desaturation of omega-3 fatty acids. <b><i>Prostaglandins Leukot Essent Fatty Acids</i></b> S0952-3278(18)30068-1
+<li>Y Chen, J Wang, N Yang, Z Wen, <b><u>X Sun</u></b>, Y Chai, Z Ma (2018). Wheat microbiome bacteria can reduce virulence of a plant pathogenic fungus by altering histone acetylation. <b><i>Nature Communications</i></b> 9:3429.
+<li>C Xu, C Jiao, H Sun, X Cai, X Wang, C Ge, Y Zheng, W Liu, <b><u>X Sun</u></b>, Y Xu, J Deng, Z Zhang, S Huang, S Dai, B Mou, Q Wang, Z Fei, Q Wang (2017). Draft genome of spinach and transcriptome diversity of 120 Spinacia accessions. <b><i>Nature Communications</i></b> 8:15275.
+<li>R Ruan, M Wang, X Liu, <b><u>X Sun</u></b>, K Chung, H Li (2017). Functional analysis of two sterol regulatory element binding proteins in <i>Penicillium digitatum</i>. <b><i>PLoS One</i></b> 12:e0176485. 
+<li>M Wang, <b><u>X Sun</u></b>, D Yu, J Xu K Chung, H Li. (2016). Genomic and transcriptomic analyses of the tangerine pathotype of <i>Alternaria alternata</i> in response to oxidative stress. <b><i>Scientific Reports</i></b> 6:32437.
+<li>H Ma, <b><u>X Sun</u></b>, M Wang, Y Gai, K Chung, H Li. (2016). The citrus postharvest pathogen <i>Penicillium digitatum</i> depends on the PdMpkB kinase for developmental and virulence functions. <b><i>International Journal of Food Microbiology</i></b> 235:167-176.
+<li>C Zhu, W Wang, M Wang, R Ruan, <b><u>X Sun</u></b>, M He, C Mao, H Li. (2015). Deletion of PdMit1, a homolog of yeast Csg1, affects growth and Ca 2+ sensitivity of the fungus <i>Penicillium digitatum</i>, but does not alter virulence. <b><i>Research in Microbiology</i></b> 166:143-152.
+<li>M Wang, <b><u>X Sun</u></b>, C Zhu, Q Xu, R Ruan, D Yu, H Li (2015). PdbrlA, PdabaA and PdwetA control distinct stages of conidiogenesis in¬ <i>Penicillium digitatum</i>. <b><i>Research in Microbiology</i></b> 166:56-65.
+<li>M Wang, C Chen, C Zhu, <b><u>X Sun</u></b>, R Ruan, H Li (2014). Os2 MAP kinase-mediated osmostress tolerance in <i>Penicillium digitatum</i> is associated with its positive regulation on glycerol synthesis and negative regulation on ergosterol synthesis. <b><i>Microbiological Research</i></b> 169:511-521.
+<li>Q Xu, C Zhu, M Wang, <b><u>X Sun</u></b>, H Li (2014). Improvement of a gene targeting system for genetic manipulation in <i>Penicillium digitatum</i>. <b><i>Journal of Zhejiang University Science B</i></b> 15:116-124.
+<li>T Zhang, <b><u>X Sun</u></b>, Q Xu, C Zhu, Q Li, H Li (2013). PdSNF1, a sucrose non-fermenting protein kinase gene, is required for <i>Penicillium digitatum</i> conidiation and virulence. <b><i>Applied Microbiology and Biotechnology</i></b> 97:5433-5445.
+<li>T Zhang, <b><u>X Sun</u></b>, Q Xu, C Luis González, H Li (2013). The pH signaling transcription factor PacC is required for full virulence in <i>Penicillium digitatum</i>. <b><i>Applied Microbiology and Biotechnology</i></b> 97:9087-9098.
+<li>T Zhang, Q Xu, <b><u>X Sun</u></b>, H Li (2013). The calcineurin-responsive transcription factor Crz1 is required for conidation, full virulence and DMI resistance in <i>Penicillium digitatum</i>. <b><i>Microbiological Research</i></b> 168:211-222.
+<li>J Wang, <b><u>X Sun</u></b>, L Lin, T Zhang, Z Ma, H Li (2012). PdMfs1, a major facilitator superfamily transporter from <i>Penicillium digitatum</i>, is partially involved in the imazalil-resistance and pathogenicity. <b><i>African Journal of Microbiology Research</i></b> 6:95-105.
+<li>Y Fu, M Wang, R Ruan, C Zhu, <b><u>X Sun</u></b>, H Li (2015). Baseline sensitivity to fludioxonil of <i>Penicillum digitatum</i> population from citrus in China. <b><i>Acta Agriculturae Zhejiangensis</i></b> 27:68-74 (In Chinese).
+<li>M Zhang, C Zhang, <b><u>X Sun</u><b>, H Li, Z Zhu (2015). CRISPR/Cas: the emerging tool for insect genomic study. <b><i>Chinese Bulletin of Life Sciences</i></b> 27:99-106 (In Chinese).
+<li>D Feng, <b><u>X Sun</u><b>, L Jiang, J Chen, H Li (2011). Resistance level and mechanism of <i>Penicillium digitatum</i> to imazalil and carbendazim in Quzhou, Zhejiang. <b><i>Chinese Journal of Pesticide Science</i><b> 13:341-346 (In Chinese).
+</ol>
+</p>
+<br>
 
-Patent
-X Sun and H Li. New method for detecting and genotyping the DMI fungicide resistant populations in Penicillium digitatum. (China; No: CN102115790B)
+<p><b>Patent</b></p>
+<p>
+<b><u>X Sun</u></b> and H Li. New method for detecting and genotyping the DMI fungicide resistant populations in <i>Penicillium digitatum</i>. (China; No: CN102115790B)
+</p>
+<br>
 
-Presentation & Poster
-1.	Domestication Genetics of Apple. Nanjing Agriculture University, 2020 (Invited talk).
-2.	Genome and evolution of wild and cultivated apples. Boyce Thompson Institute, 2019 (Seminar series oral presentation).
-3.	Genome evolution of arbuscular mycorrhizal fungus Glomus versiforme and its endobacteria during long-term association. American Society of Plant Biologists, Austin 2017 (poster).
-4.	Uncovering tomato virome using sRNA sequencing. Boyce Thompson Institute, 2017 (Seminar series oral presentation).
-5.	Gene Regulation at Two Levels. Kunming Institute of Botany, Chinese Academy of Sciences, 2015 (Invited talk).
-6.	Coordinated evolution of transcriptional and post-transcriptional regulation for mitochondrial functions in yeasts. Mycological Society Annual Meeting, Shanghai 2015 (Invited talk).  
-7.	Evolution of gene regulation during transcription and translation. Society for Molecular Biology and Evolution, Chicago 2013 (poster). 
-8.	Functional Characterization of SRE Binding Proteins in Penicillium digitatum. Plant Pathology Meeting, Shenyang 2014 (poster).
-9.	Transposon mediated DMI fungicide resistance in Penicillium digitatum. Chemical Control for Plant Diseases Meeting, Haikou 2010 (Invited talk).
-
-Journal Reviewer
+<p><b>Journal Reviewer</b></p>
+<p>
 Horticulture Research; Plant and Cell Physiology; Horticultural Plant Journal; Scientific Reports; Plant Pathology; Genes; New Phytologist; International Journal of Molecular Sciences
+</p>
+<br>
 
-Journal Editor
+<p><b>Journal Editor</b></p>
+<p>
 Biomolecules (topic editor); Frontiers in Genetics - Evolutionary and Population Genetics (Review Editor)
+</p>
+<br>
 
-Database development
+<p><b>Database development</b></p>
+<p>
 Chinese tomato virome database (http://ted.bti.cornell.edu/CtomatoVirome/index.html)
+</p>
+<br>
 
-Funding
+<p><b>Funding</b></p>
+<p>
 Zhejiang A&F University Startup Grant, 2021.03-2026.03, 4,500,000 RMB.
+</p>
+<br>
